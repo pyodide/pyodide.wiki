@@ -2,7 +2,7 @@ A Pyodide sprint will take place in Salt Lake City at [PyCon US](https://us.pyco
 
 ### Participants
 
-*(If you are planning to attend please add your name)*
+*(If you are planning to attend please add your name below)*
  - Roman Yurchak (@rth): May 2 to 5, in-person
  - Hood Chatham (@hoodmane): May 2 to 5, in-person
 
