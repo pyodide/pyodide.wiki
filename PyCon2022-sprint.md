@@ -6,6 +6,7 @@ A Pyodide sprint will take place in Salt Lake City at [PyCon US](https://us.pyco
  - Roman Yurchak (@rth): May 2 to 5, in-person
  - Hood Chatham (@hoodmane): May 2 to 5, in-person
  - Will Lachance (@wlach): May 2 to 5, virtual
+ - Gyeongjae Choi (@ryanking13): May 2 to 5, virtual
 
 Due to PyCon US rules this year, all those that participate in sprints (in person) must be registered to attend the conference, and attendees to the conference must provide proof of Covid vaccination status. 
 
